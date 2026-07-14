@@ -1,2 +1,77 @@
 .attribution { font-size: 0.6875rem; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
+
+
+* {
+  margin:0;
+  padding: 0;
+  box-sizing:border-box;
+  font-family: Outfit;
+ 
+}
+
+:root {
+  --slate: #1F314F;
+  --Slate-500: #68778D;
+  --Slate-300: #D5E1Ef;
+  --White: #FFFFFF;
+}
+
+body {
+  background-color: #D5E1Ef;
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 20px;
+  margin-top: 15rem;
+  margin-bottom: 10rem;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, .2);
+  max-width: 290px;
+}
+
+
+img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  
+}
+.image-container {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow:visible;
+
+}
+
+
+p {
+  text-align: center;
+}
+
+.text-1 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 120%;
+  letter-spacing: 0px;
+}
+
+.text-2 {
+  font-size: 15px;
+  line-height: 140%;
+  padding-top: 1rem;
+  letter-spacing: 0.2px;
+  color:var(--Slate-500);
+}
