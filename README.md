@@ -1,4 +1,4 @@
-# Frontend Mentor - QR code component solution
+# Frontend Mentor - QR code and Blog Card solution
 
 This is my solution to the QR code component challenge on Frontend Mentor. Frontend Mentor challenges help developers practice by building real world designs from scratch.
 
