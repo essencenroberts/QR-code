@@ -26,8 +26,8 @@ This is my solution to the QR code component challenge on Frontend Mentor. Front
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/essencenroberts/QR-code)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [solution URL](https://github.com/essencenroberts/QR-code)
+- Live Site URL: [ live site URL ](https://your-live-site-url.com)
 
 ## My process
 
