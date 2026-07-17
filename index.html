@@ -9,34 +9,48 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./style.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+ 
+
+ <link rel="stylesheet" href="./style.css">
+  
 
   
   <title> Blog preview card</title>
 
 
 </head>
-<body>
-  <main>
-   <div class="card-container">
-      <div class="image-container">
-        <img src="./assets/images/illustration-article.svg" alt="article illustration">
+<body class="d-flex justify-content-center flex-column m-0 p-0" style="background-color:#F4D04E; min-height: 100vh; align-items: center;">
+  <main class="d-flex">
+   <div class="card-container bg-white d-flex justify-content-center align-content-center flex-column w-100 border border-dark rounded-4 p-3" style="max-width: 400px;
+  width: 100%; box-shadow: 10px 10px 0px 0px #000000;">
+      <div class="image-container" style="width: 100%;">
+        <img src="./assets/images/illustration-article.svg" class="d-block" alt="article illustration"; style="width: 100%;
+        margin-bottom: 1.5rem; border-radius: 10px;"
+      >
       </div>
       <div class="learn">
-        <p class="learning">Learning</p>
+        <p class="learning fw-bold p-2 d-inline-block border-radius-2 rounded-3 text-center" style="background-color:#F4D04E; width: 6rem; ">Learning</p>
       </div>
       
 
-    <p class="publish">Published 21 Dec 2023</p>
+    <p class="publish lh-sm fw-semibold">Published 21 Dec 2023</p>
 
-    <h1>HTML & CSS foundations</h1>
+    <h1 class="fw-bold lh-base fs-2">HTML & CSS foundations</h1>
 
-    <p class="p">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+    <p class="p fw-medium" style="color:#acabab;
+  line-height: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0px;">These languages are the backbone of every website, defining structure, content, and presentation.</p>
    
     <div>
-      <header class="header">
+      <header class="header lh-base d-flex" style="gap: .75rem">
         <img src="./assets/images/image-avatar.webp" class="author">
-        <p>Greg Hooper</p>
+        <p class="fw-bolder" style="
+  align-items: center;
+  padding-top: 1rem; ">Greg Hooper</p>
       </header>
     </div>
 
@@ -44,7 +58,7 @@
   </main>
   
   
-  <footer class="attribution">
+  <footer class="attribution p-3">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Essence</a>.
   </footer>
