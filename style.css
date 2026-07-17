@@ -1,13 +1,8 @@
-.attribution { font-size: 0.6875rem; text-align: center; }
-.attribution a { color: hsl(228, 45%, 44%); }
 
+ * {
 
-* {
-  margin:0;
-  padding: 0;
-  box-sizing:border-box;
   font-family: Outfit;
- 
+  box-sizing: border-box;
 }
 
 :root {
@@ -17,10 +12,13 @@
   --White: #FFFFFF;
 }
 
+/*
+
 body {
   background-color: #D5E1Ef;
   min-height: 50vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
@@ -74,4 +72,9 @@ p {
   padding-top: 1rem;
   letter-spacing: 0.2px;
   color:var(--Slate-500);
+}
+
+*/
+@media screen and (min-width: 768px) {
+
 }
